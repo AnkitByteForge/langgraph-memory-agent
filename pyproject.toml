@@ -1,0 +1,17 @@
+[project]
+name = "agent-with-memory"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "asyncio>=3.4.3",
+    "langchain>=0.3.25",
+    "langchain-core>=0.3.65",
+    "langgraph>=0.4.8",
+    "openai>=1.76.0",
+    "pydantic>=2.11.3",
+    "pymongo==4.15.4",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.3",
+]
